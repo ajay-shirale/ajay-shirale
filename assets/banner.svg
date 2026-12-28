@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ajay Shirale — Full Stack .NET Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1F"/>
+      <stop offset="0.55" stop-color="#101736"/>
+      <stop offset="1" stop-color="#1B0F38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+      <animate attributeName="x1" values="0;0.35;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.65;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <ellipse cx="980" cy="40" rx="420" ry="260" fill="url(#glow)"/>
+  <ellipse cx="120" cy="360" rx="380" ry="220" fill="url(#glow)" opacity="0.7"/>
+  <g fill="#38BDF8">
+    <circle cx="90" cy="70" r="3" opacity="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="90" r="3.5" opacity="0.8"><animate attributeName="opacity" values="1;0.2;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="290" r="2.6" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="300" r="2.6" opacity="0.7"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="52" r="2.4" opacity="0.7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="92" font-size="25" font-weight="600" letter-spacing="7" fill="#7DD3FC">HELLO, I AM</text>
+    <text x="600" y="172" font-size="82" font-weight="900" letter-spacing="3" fill="#F8FAFC">AJAY <tspan fill="url(#accent)">SHIRALE</tspan></text>
+    <text x="600" y="222" font-size="31" font-weight="700" fill="#C7D2FE">Full Stack .NET Developer</text>
+    <text x="600" y="262" font-size="21" fill="#94A3B8">C#  ·  ASP.NET Core  ·  Angular  ·  SQL Server  ·  Azure   |   Pune, India</text>
+  </g>
+  <rect x="430" y="292" width="340" height="5" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Consolas, monospace" font-size="44" font-weight="700" fill="#38BDF8" opacity="0.85">
+    <text x="70" y="205">&lt;/&gt;</text>
+    <text x="1040" y="205" fill="#A78BFA">{ ; }</text>
+  </g>
+</svg>
