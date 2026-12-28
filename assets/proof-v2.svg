@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="02 Recognition — Proof, on the record. 20% faster APIs, 25% fewer defects, Excellent Contribution Award 2026, AZ-900."><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B1F"/><stop offset="0.6" stop-color="#101736"/><stop offset="1" stop-color="#1B0F38"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.55" stop-color="#818CF8"/><stop offset="1" stop-color="#A78BFA"/><animate attributeName="x1" values="0;0.3;0" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="1;0.7;1" dur="7s" repeatCount="indefinite"/></linearGradient></defs>
+<rect width="1200" height="540" fill="url(#bg)"/>
+<rect width="1200" height="190" fill="none"/><text x="70" y="72" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="700" letter-spacing="4" fill="#38BDF8">02 · RECOGNITION</text><text x="1130" y="72" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#A5B4FC">measured, not claimed</text><text x="70" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#F8FAFC">Proof, <tspan font-style="italic" fill="#7DD3FC">on the record.</tspan></text><rect x="70" y="168" width="1060" height="3" fill="url(#acc)"/>
+<rect x="70" y="230" width="248" height="240" rx="20" fill="#EEF2FF"/>
+    <rect x="70" y="230" width="248" height="10" rx="5" fill="url(#acc)"/>
+    <text x="194" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#4F46E5">20%</text>
+    <text x="194" y="388" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#111827">faster APIs</text>
+    <text x="194" y="428" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#475569">API optimisation</text><rect x="342" y="230" width="248" height="240" rx="20" fill="#EEF2FF"/>
+    <rect x="342" y="230" width="248" height="10" rx="5" fill="url(#acc)"/>
+    <text x="466" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#4F46E5">25%</text>
+    <text x="466" y="388" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#111827">fewer defects</text>
+    <text x="466" y="428" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#475569">monitoring + RCA</text><rect x="614" y="230" width="248" height="240" rx="20" fill="#EEF2FF"/>
+    <rect x="614" y="230" width="248" height="10" rx="5" fill="url(#acc)"/>
+    <text x="738" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#4F46E5">2026</text>
+    <text x="738" y="388" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#111827">Excellent Award</text>
+    <text x="738" y="428" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#475569">Infosys · June</text><rect x="886" y="230" width="248" height="240" rx="20" fill="#EEF2FF"/>
+    <rect x="886" y="230" width="248" height="10" rx="5" fill="url(#acc)"/>
+    <text x="1010" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#4F46E5">AZ-900</text>
+    <text x="1010" y="388" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#111827">Azure certified</text>
+    <text x="1010" y="428" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#475569">Fundamentals</text>
+</svg>
