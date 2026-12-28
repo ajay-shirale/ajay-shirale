@@ -13,6 +13,7 @@
 <img src="assets/projects-2.svg" width="100%" alt="Developer Portfolio and Banking on Blockchain projects."/>
 
 <p align="center">
+  <a href="https://github.com/ajay-shirale/TaskForge"><img src="https://img.shields.io/badge/Featured-TaskForge_.NET_Full_Stack-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=dotnet" alt="TaskForge — ASP.NET Core and Angular full-stack project"/></a>
   <a href="https://ajayshirale.netlify.app"><img src="https://img.shields.io/badge/Live-Portfolio-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=netlify" alt="Live portfolio"/></a>
   <a href="https://github.com/ajay-shirale/Ajay_Portfolio-"><img src="https://img.shields.io/badge/Repository-Portfolio-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=github" alt="Portfolio repository"/></a>
   <a href="https://github.com/ajay-shirale/Blockchain"><img src="https://img.shields.io/badge/Repository-Blockchain-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=github" alt="Blockchain repository"/></a>
