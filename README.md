@@ -1,74 +1,35 @@
-<div align="center">
+<a href="https://ajayshirale.netlify.app"><img src="assets/hero.svg" width="100%" alt="Ajay Shirale — Full Stack .NET Developer. Building enterprise systems that perform."/></a>
 
-<img src="assets/banner-v2.svg" alt="Ajay Shirale — Full Stack .NET Developer" width="100%"/>
+<p align="center">
+  <a href="https://ajayshirale.netlify.app"><img src="https://img.shields.io/badge/Portfolio-ajayshirale.netlify.app-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=netlify" alt="Portfolio website"/></a>
+  <a href="https://www.linkedin.com/in/ajay-shirale"><img src="https://img.shields.io/badge/LinkedIn-ajay--shirale-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=linkedin" alt="LinkedIn profile"/></a>
+  <img src="https://img.shields.io/badge/Pune-India-312E81?style=for-the-badge&labelColor=070B1F&logoColor=A78BFA&logo=googlemaps" alt="Based in Pune, India"/>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ajayshirale.netlify.app-0B1226?style=for-the-badge&logo=netlify&logoColor=38BDF8)](https://ajayshirale.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajay--shirale-0B1226?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/ajay-shirale)
-[![Location](https://img.shields.io/badge/Pune-India-0B1226?style=for-the-badge&logo=googlemaps&logoColor=A78BFA)](#)
+<img src="assets/about.svg" width="100%" alt="01 About — Hello, I'm Ajay. Full Stack .NET Developer, 5 years at Infosys and Capgemini, Pune."/>
+<img src="assets/proof.svg" width="100%" alt="02 Recognition — Proof, on the record. 20% faster APIs, 25% fewer defects, Excellent Contribution Award 2026, AZ-900."/>
+<img src="assets/work-title.svg" width="100%" alt="03 Selected work — Products, not assignments."/>
+<img src="assets/projects-1.svg" width="100%" alt="Employee Travel Management and Electricity Bill Management projects."/>
+<img src="assets/projects-2.svg" width="100%" alt="Developer Portfolio and Banking on Blockchain projects."/>
 
-</div>
+<p align="center">
+  <a href="https://ajayshirale.netlify.app"><img src="https://img.shields.io/badge/Live-Portfolio-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=netlify" alt="Live portfolio"/></a>
+  <a href="https://github.com/ajay-shirale/Ajay_Portfolio-"><img src="https://img.shields.io/badge/Repository-Portfolio-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=github" alt="Portfolio repository"/></a>
+  <a href="https://github.com/ajay-shirale/Blockchain"><img src="https://img.shields.io/badge/Repository-Blockchain-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=github" alt="Blockchain repository"/></a>
+</p>
 
-## 👋 Hello, I'm Ajay
-
-Full Stack .NET Developer with **5 years of enterprise experience** at **Infosys** and **Capgemini**, building and optimising business-critical applications used by global clients. I work across the stack — APIs, databases, Angular frontends and Azure cloud — and I care about measurable results: faster systems, fewer production defects, cleaner code.
-
-## 🏆 Proof, on the record
-
-| ⚡ **20% faster APIs** | 🛡️ **25% fewer production defects** |
-| :---: | :---: |
-| API optimisation at Infosys | Monitoring & root-cause analysis |
-| 🏅 **Excellent Contribution Award** | ☁️ **AZ-900 Certified** |
-| Infosys, June 2026 — STO SOX automation | Microsoft Azure Fundamentals |
-
-## 🚀 Products, not assignments
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **Employee Travel Management System** | Streamlines employee travel requests — 30% less manual processing, 500+ monthly transactions | ASP.NET MVC · C# · Entity Framework · SQL Server · Azure |
-| **Electricity Bill Management System** | Billing + automated notifications for 20+ businesses — 25% better billing efficiency | Angular · REST API · Firebase |
-| **[Portfolio](https://github.com/ajay-shirale/Ajay_Portfolio-)** | My developer portfolio — 3D hero, animations, live on Netlify | HTML · CSS · JavaScript · Three.js · GSAP |
-| **[Banking System Using Blockchain](https://github.com/ajay-shirale/Blockchain)** | Deposit, withdraw and check balance on an Ethereum smart contract from the browser | Web3.js · Ethereum · JavaScript |
-
-## 🛠️ The tools I reach for
+<img src="assets/toolkit.svg" width="100%" alt="04 Toolkit — The tools I reach for. C#, ASP.NET Core, Angular, SQL Server, Azure and more."/>
+<img src="assets/commits-title.svg" width="100%" alt="05 Commit log — A year of building."/>
 
 <div align="center">
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
-## 📈 A year of building
-
-<div align="center">
-
 <img src="https://ghchart.rshah.org/818CF8/ajay-shirale" alt="Ajay's GitHub contribution heatmap — a year of building, one square at a time" width="100%"/>
-
-*One square at a time.*
-
 </div>
 
-## 🎓 Credentials
+<img src="assets/credentials.svg" width="100%" alt="06 Credentials — AZ-900, Excellent Contribution Award, EdgeVerve AI Next, B.Tech Computer Science."/>
 
-- ☁️ **Microsoft Azure Fundamentals (AZ-900)** — certified
-- 🏅 **Excellent Contribution Award** — Infosys, June 2026
-- 🤖 **EdgeVerve AI Next** — Digital Worker Professional, score 84
-- 🎓 **B.Tech, Computer Science & Engineering** — 2021
+<p align="center">
+  <a href="https://www.linkedin.com/in/ajay-shirale"><img src="https://img.shields.io/badge/LinkedIn-ajay--shirale-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=linkedin" alt="LinkedIn profile"/></a>
+  <a href="https://ajayshirale.netlify.app"><img src="https://img.shields.io/badge/Portfolio-ajayshirale.netlify.app-312E81?style=for-the-badge&labelColor=070B1F&logoColor=7DD3FC&logo=netlify" alt="Portfolio website"/></a>
+</p>
 
----
-
-<div align="center">
-
-### Let's build something worth explaining. 💻
-
-**[Portfolio](https://ajayshirale.netlify.app)** · **[LinkedIn](https://www.linkedin.com/in/ajay-shirale)** · Pune, India
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="07 Connect — Let's build something worth explaining. Ajay — building systems that perform."/>

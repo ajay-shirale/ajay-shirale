@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Ajay Shirale — Full Stack .NET Developer. Building enterprise systems that perform."><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B1F"/><stop offset="0.6" stop-color="#101736"/><stop offset="1" stop-color="#1B0F38"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.55" stop-color="#818CF8"/><stop offset="1" stop-color="#A78BFA"/><animate attributeName="x1" values="0;0.3;0" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="1;0.7;1" dur="7s" repeatCount="indefinite"/></linearGradient></defs>
+<rect width="1200" height="520" fill="url(#bg)"/>
+<circle cx="1055" cy="70" r="150" fill="none" stroke="#4F46E5" stroke-width="2" opacity="0.6"/>
+<circle cx="1055" cy="70" r="105" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.45"/>
+<circle cx="90" cy="80" r="4" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="520" cy="60" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="640" cy="440" r="4" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" repeatCount="indefinite"/></circle><circle cx="120" cy="450" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="1120" cy="430" r="4" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="4.6s" repeatCount="indefinite"/></circle>
+<text x="80" y="105" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" letter-spacing="6" fill="#38BDF8">HELLO, I AM</text>
+<text x="78" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="#F8FAFC">Ajay</text>
+<text x="78" y="312" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" font-style="italic" fill="#7DD3FC">Shirale</text>
+<text x="82" y="378" font-family="Consolas, 'Courier New', monospace" font-size="30" font-weight="700" fill="#E0E7FF">FULL STACK .NET DEVELOPER</text>
+<text x="82" y="428" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#CBD5E1">Building enterprise systems that perform.</text>
+<rect x="82" y="458" width="300" height="6" rx="3" fill="url(#acc)"/>
+<g transform="translate(905,235) scale(1.02)">
+      <ellipse cx="0" cy="215" rx="150" ry="24" fill="#000" opacity="0.35"/>
+      <path d="M-105 215 Q-115 70 -60 30 L60 30 Q115 70 105 215 Z" fill="#6D28D9"/>
+      <path d="M-105 215 Q-115 70 -60 30 L-20 30 Q-55 110 -45 215 Z" fill="#7C3AED"/>
+      <rect x="-38" y="150" width="76" height="52" rx="14" fill="#5B21B6"/>
+      <path d="M-95 80 Q-160 30 -150 -45" stroke="#6D28D9" stroke-width="42" fill="none" stroke-linecap="round"/>
+      <circle cx="-152" cy="-58" r="27" fill="#F2C29B"/>
+      <path d="M95 85 Q150 130 128 178" stroke="#6D28D9" stroke-width="42" fill="none" stroke-linecap="round"/>
+      <circle cx="0" cy="-70" r="92" fill="#F2C29B"/>
+      <path d="M-92 -95 A92 92 0 0 1 92 -95 L92 -118 A92 70 0 0 0 -92 -118 Z" fill="#3B2A20"/>
+      <path d="M-98 -118 A98 78 0 0 1 98 -118 L98 -98 L-98 -98 Z" fill="#F8FAFC"/>
+      <rect x="72" y="-128" width="88" height="24" rx="12" fill="#E2E8F0" transform="rotate(14 72 -128)"/>
+      <rect x="-34" y="-168" width="68" height="20" rx="10" fill="#38BDF8"/>
+      <path d="M-100 -70 A100 100 0 0 1 100 -70" stroke="#1E293B" stroke-width="20" fill="none"/>
+      <rect x="-122" y="-78" width="42" height="76" rx="19" fill="#1E293B"/>
+      <rect x="80" y="-78" width="42" height="76" rx="19" fill="#1E293B"/>
+      <circle cx="-101" cy="-40" r="10" fill="#38BDF8"/><circle cx="101" cy="-40" r="10" fill="#38BDF8"/>
+      <ellipse cx="-34" cy="-62" rx="13" ry="18" fill="#1F2937"/>
+      <ellipse cx="34" cy="-62" rx="13" ry="18" fill="#1F2937"/>
+      <circle cx="-29" cy="-69" r="5" fill="#FFF"/><circle cx="39" cy="-69" r="5" fill="#FFF"/>
+      <ellipse cx="-62" cy="-28" rx="15" ry="9" fill="#F5A38B" opacity="0.8"/>
+      <ellipse cx="62" cy="-28" rx="15" ry="9" fill="#F5A38B" opacity="0.8"/>
+      <path d="M-24 -26 Q0 -4 24 -26" stroke="#9A3412" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <g transform="translate(88,168) rotate(-6)">
+        <rect x="-78" y="-52" width="156" height="104" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+        <text x="0" y="14" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="44" font-weight="700" fill="#7DD3FC">&lt;/&gt;</text>
+        <rect x="-92" y="52" width="184" height="14" rx="7" fill="#334155"/>
+      </g>
+    </g>
+</svg>

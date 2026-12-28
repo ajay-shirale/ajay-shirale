@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="01 About — Hello, I'm Ajay. Full Stack .NET Developer, 5 years at Infosys and Capgemini, Pune."><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B1F"/><stop offset="0.6" stop-color="#101736"/><stop offset="1" stop-color="#1B0F38"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.55" stop-color="#818CF8"/><stop offset="1" stop-color="#A78BFA"/><animate attributeName="x1" values="0;0.3;0" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="1;0.7;1" dur="7s" repeatCount="indefinite"/></linearGradient></defs>
+<rect width="1200" height="560" fill="url(#bg)"/>
+<rect width="1200" height="190" fill="none"/><text x="70" y="72" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="700" letter-spacing="4" fill="#38BDF8">01 · ABOUT</text><text x="1130" y="72" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#A5B4FC">Pune, India</text><text x="70" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#F8FAFC">Hello, I'm <tspan font-style="italic" fill="#7DD3FC">Ajay.</tspan></text><rect x="70" y="168" width="1060" height="3" fill="url(#acc)"/>
+<text x="70" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="37" fill="#CBD5E1">Full Stack .NET Developer with <tspan fill="#F8FAFC" font-weight="700">5 years of enterprise experience</tspan></text>
+<text x="70" y="314" font-family="Georgia, 'Times New Roman', serif" font-size="37" fill="#CBD5E1">at <tspan fill="#7DD3FC" font-weight="700">Infosys</tspan> and <tspan fill="#7DD3FC" font-weight="700">Capgemini</tspan> — APIs, Angular frontends,</text>
+<text x="70" y="366" font-family="Georgia, 'Times New Roman', serif" font-size="37" fill="#CBD5E1">SQL Server and Azure, for global clients.</text>
+<text x="70" y="428" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-style="italic" fill="#A5B4FC">Faster systems. Fewer defects. Cleaner code.</text>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+  <g><rect x="70" y="466" width="330" height="66" rx="14" fill="#0D1430" stroke="#4F46E5" stroke-width="2"/>
+  <text x="235" y="509" font-size="30" font-weight="700" fill="#F8FAFC">5 years · 2 companies</text></g>
+  <g><rect x="435" y="466" width="330" height="66" rx="14" fill="#0D1430" stroke="#4F46E5" stroke-width="2"/>
+  <text x="600" y="509" font-size="30" font-weight="700" fill="#F8FAFC">Associate Consultant</text></g>
+  <g><rect x="800" y="466" width="330" height="66" rx="14" fill="#0D1430" stroke="#4F46E5" stroke-width="2"/>
+  <text x="965" y="509" font-size="30" font-weight="700" fill="#F8FAFC">AZ-900 certified</text></g>
+</g>
+</svg>
