@@ -14,9 +14,11 @@ Full Stack .NET Developer with **5 years of enterprise experience** at **Infosys
 
 ## 🏆 Proof, on the record
 
-| ⚡ 20% faster APIs | 🛡️ 25% fewer defects | 🏅 Excellent Contribution Award | ☁️ AZ-900 Certified |
-| :---: | :---: | :---: | :---: |
-| API optimisation at Infosys | Monitoring & root-cause analysis | Infosys, June 2026 — STO SOX automation | Microsoft Azure Fundamentals |
+| ⚡ **20% faster APIs** | 🛡️ **25% fewer production defects** |
+| :---: | :---: |
+| API optimisation at Infosys | Monitoring & root-cause analysis |
+| 🏅 **Excellent Contribution Award** | ☁️ **AZ-900 Certified** |
+| Infosys, June 2026 — STO SOX automation | Microsoft Azure Fundamentals |
 
 ## 🚀 Products, not assignments
 
@@ -48,10 +50,9 @@ Full Stack .NET Developer with **5 years of enterprise experience** at **Infosys
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ajay-shirale&bg_color=070B1F&color=7DD3FC&line=818CF8&point=A78BFA&area=true&area_color=312E81&hide_border=true" alt="Ajay's GitHub contribution activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/818CF8/ajay-shirale" alt="Ajay's GitHub contribution heatmap — a year of building, one square at a time" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ajay-shirale&show_icons=true&hide_border=true&bg_color=070B1F&title_color=7DD3FC&icon_color=A78BFA&text_color=C7D2FE" alt="Ajay's GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajay-shirale&layout=compact&hide_border=true&bg_color=070B1F&title_color=7DD3FC&text_color=C7D2FE" alt="Most used languages" height="165"/>
+*One square at a time.*
 
 </div>
 
