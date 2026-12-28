@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ajay Shirale — Full Stack .NET Developer" width="100%"/>
+<img src="assets/banner-v2.svg" alt="Ajay Shirale — Full Stack .NET Developer" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ajayshirale.netlify.app-0B1226?style=for-the-badge&logo=netlify&logoColor=38BDF8)](https://ajayshirale.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ajay--shirale-0B1226?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/ajay-shirale)
